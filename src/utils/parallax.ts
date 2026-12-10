@@ -18,6 +18,10 @@ export function getAnimationStyle(index: number): { animationDuration: string } 
   return { animationDuration: `${duration}s` }
 }
 
+/** Prefer a mid/foreground layer so static gallery thumbs aren't empty sky plates. */
 export function getSceneThumbnail(scene: Scene): string {
-  return buildLayerPath(scene, scene.layers[0]!)
+  const layers = scene.layers
+  const index =
+    layers.length >= 3 ? Math.floor(layers.length * 0.6) : Math.max(0, layers.length - 1)
+  return buildLayerPath(scene, layers[index]!)
 }
