@@ -1,27 +1,21 @@
-# AI Parallax Generator
+# Parallax
 
-![Parallax Logo](public/parallax-logo.png)
+AI parallax wallpaper generator. Type a prompt and get a looping, layered pixel-art scene.
 
-An AI-powered parallax effect generator that creates immersive layered backgrounds and visual experiences.
-
-## Features
-
-- AI-generated parallax scenes with multiple depth layers
-- Interactive background elements that respond to user movement
-- Customizable parallax effects and animations
-- Modern, responsive design
-
-## Getting Started
-
-To run locally:
+## Local
 
 ```bash
-npm install
 npm start
 ```
 
-The application will open at `http://localhost:3000`
+## Wallpaper mode
 
-## Live Demo
+Open a scene fullscreen (for desktop wallpaper apps like Plash):
 
-Visit the live application: https://bicrick.github.io/parallax-app/
+```
+?wallpaper=true&scene=<id>
+```
+
+## Stack
+
+Vite + React 19 + TypeScript + Tailwind CSS v4, with [Liquid Glass UI](https://liquidglass.onemorethink.dev/) (MIT) for WebGL2 glass controls.
